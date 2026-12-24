@@ -7,4 +7,4 @@ I'm an **Electronics & Communication Engineering (ECE)** undergraduate at **Geet
 - 💻 **Skills & Tools:** 
   - **Hardware & VLSI:** Verilog, Digital Electronics, RTL Design, Altium Designer (Schematics & Component Libraries)
   - **Programming:** Python, Java, Data Science Fundamentals
-- 📫 **Connect with me:** [LinkedIn](www.linkedin.com/in/nareshlingampally)
+- 📫 **Connect with me:** [LinkedIn]([www.linkedin.com](https://linkedin.com/in/nareshlingampally)
